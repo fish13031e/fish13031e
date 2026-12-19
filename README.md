@@ -28,7 +28,6 @@ I'm interested in building efficient AI systems that bridge the gap between rese
 | Programming | Python, C |
 | Deep Learning | PyTorch, Hugging Face |
 | Development & Experiments | Git, GitHub, Google Colab |
-| Digital Design | VHDL, Vivado |
 
 ## Currently Exploring
 
