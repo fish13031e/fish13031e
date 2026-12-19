@@ -20,8 +20,6 @@ I'm interested in building efficient AI systems that bridge the gap between rese
 | Project | Focus | Status |
 | :--- | :--- | :--- |
 | **VLADE** | Knowledge distillation and quantization for efficient VLA inference. My focus is model quantization. | Ongoing research |
-| **Image Compression** | Image coding experiments and evaluation of compression efficiency and reconstruction quality. | Coursework |
-| **Graph Algorithms** | Implementing DFS, BFS and shortest-path algorithms in C using adjacency matrices. | Coursework |
 
 ## Technical Toolkit
 
