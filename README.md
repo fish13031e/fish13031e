@@ -1,4 +1,4 @@
-# Hi, I'm John 👋
+# 황인호
 
 **Multimedia Engineering Undergraduate · AI & Machine Learning**
 
