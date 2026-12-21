@@ -1,6 +1,6 @@
 # 황인호
 
-**Multimedia Engineering Undergraduate · AI & Machine Learning**
+**AI & Machine Learning**
 
 Konkuk University, South Korea
 
